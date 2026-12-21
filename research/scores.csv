@@ -1,0 +1,4 @@
+stage,caught,missed,valid_rejected,valid_accepted
+parse,100,800,0,100
+contract,800,100,0,100
+pair_check_and_contract,900,0,0,100
